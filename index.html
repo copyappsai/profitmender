@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5f0">
+  <meta name="description" content="Get early access to ProfitMender, a profitability workspace for ecommerce stores. Discover margin leaks and make clearer business decisions.">
+  <title>ProfitMender — Early access</title>
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="ProfitMender home"><img src="./mark.svg" alt="" width="36" height="36"><span>Profit<span class="accent">Mender</span></span></a>
+      <a class="header-link" href="#early-access">Early access <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="headline">
+      <div class="eyebrow"><span class="dot"></span> Ecommerce profitability intelligence</div>
+      <h1 id="headline">Find hidden losses. Fix your margins.<br><em>Grow smarter.</em></h1>
+      <p class="intro">ProfitMender helps online stores uncover unprofitable products, understand rising costs, and make better decisions with clear profit insights.</p>
+      <div id="early-access" class="signup">
+        <form id="waitlist-form" method="post">
+          <label for="email" class="sr-only">Your email address</label>
+          <div class="form-row">
+            <input id="email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required maxlength="254">
+            <button type="submit" id="submit-button">Get early access <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="trap" aria-hidden="true"><label>Leave this empty <input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+          <label class="consent"><input type="checkbox" name="consent" value="yes" required> <span>I agree to receive an email when ProfitMender early access opens. I can unsubscribe at any time.</span></label>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form><p><a href="./privacy.html">Privacy information</a></p>
+      </div>
+      <ul class="trust" aria-label="Product highlights">
+        <li><span aria-hidden="true">✓</span> Read-only by design</li>
+        <li><span aria-hidden="true">✓</span> Shopify &amp; WooCommerce</li>
+        <li><span aria-hidden="true">✓</span> No card required</li>
+      </ul>
+    </section>
+    <section class="preview-wrap" aria-label="Illustrative ProfitMender dashboard">
+      <div class="preview">
+        <div class="browser-bar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="address">profitmender / sample / alder-and-tide</span></div>
+        <div class="preview-body">
+          <div class="preview-heading">
+            <div><p class="kicker">Profitability audit · Q3 2026</p><h2>Alder &amp; Tide</h2></div>
+            <span class="sample">Illustrative data</span>
+          </div>
+          <div class="metrics">
+            <div><span>Net revenue</span><strong>€101.2K</strong></div>
+            <div><span>Gross margin</span><strong>61.6%</strong></div>
+            <div><span>Contribution profit</span><strong>€18.0K</strong></div>
+            <div><span>Contribution margin</span><strong>17.8%</strong></div>
+          </div>
+          <div class="dashboard-grid">
+            <div class="panel">
+              <h3>Where revenue goes</h3><p class="kicker">Share of net revenue</p>
+              <div class="stack" role="img" aria-label="Cost of goods 38.4%, marketing 29.4%, fulfillment 11.6%, fees 2.8%, contribution 17.8%">
+                <i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i><i class="c5"></i>
+              </div>
+              <ul class="legend">
+                <li><span><i class="c1"></i>Cost of goods</span><b>38.4%</b></li>
+                <li><span><i class="c2"></i>Marketing</span><b>29.4%</b></li>
+                <li><span><i class="c3"></i>Fulfillment</span><b>11.6%</b></li>
+                <li><span><i class="c4"></i>Payment fees</span><b>2.8%</b></li>
+                <li><span><i class="c5"></i>Contribution</span><b>17.8%</b></li>
+              </ul>
+            </div>
+            <div class="panel">
+              <h3>Product contribution</h3><p class="kicker">Selected products · Q3 2026</p>
+              <ul class="products">
+                <li><span>Harbor Linen Throw</span><b>+€16.4K</b></li>
+                <li><span>Cove Stoneware Set</span><b>+€5.9K</b></li>
+                <li><span>Tidal Linen Cushion</span><b>+€2.3K</b></li>
+                <li><span>Driftwood Candle Trio</span><b class="negative">−€1.5K</b></li>
+                <li><span>Reed Ceramic Planter</span><b class="negative">−€6.0K</b></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="benefits" aria-labelledby="benefits-title">
+      <p class="kicker">What ProfitMender helps you do</p>
+      <h2 id="benefits-title">From store data to clearer decisions.</h2>
+      <div class="benefit-grid">
+        <article><span>01</span><h3>Find losing products</h3><p>See contribution by product after relevant costs are included.</p></article>
+        <article><span>02</span><h3>Understand your costs</h3><p>Identify where shipping, fees and marketing are affecting margins.</p></article>
+        <article><span>03</span><h3>Compare scenarios</h3><p>Explore the estimated impact of pricing and spending changes.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer><span>© <span id="year">2026</span> ProfitMender</span><a href="#early-access">Early access ↑</a></footer>
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>
